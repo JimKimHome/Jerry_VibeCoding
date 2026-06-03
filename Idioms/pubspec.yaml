@@ -1,0 +1,19 @@
+name: chengxin_idiom
+description: A quiet Chinese idiom app with Android home screen widget support.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.7.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/idioms.json
